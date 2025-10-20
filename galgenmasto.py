@@ -1,3 +1,4 @@
+#!/usr/bin/env python
 footer = "@galgodon@fedigroups.social #galgenmasto #galgenfedi"
 show_nicht_dabei = True  # sollen alle geratenen Buchstaben gezeigt werden?
 nicht_dabei_message = "Nicht dabei:"
