@@ -56,6 +56,9 @@ Galgenmasto. Ein Werkzeug fuer Galgenbauer.
           show_nicht_dabei: True oder False, sollen falsch geratene Buchstaben aufgezaehlt werden?
           nicht_dabei_message: wenn diese Buchstaben gezeigt werden, welcher Text soll davor stehen?
 
+          Die Idee zu diesem Tool stammt von @NerdImNetz@troet.cafe
+          unter https://troet.cafe/@NerdImNetz/115404670963418001.
+
           """)
 
 
